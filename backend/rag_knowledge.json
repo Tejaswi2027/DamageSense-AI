@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "id": "causes_1",
+      "topic": "Causes of vehicle damage",
+      "content": "Common causes include high-speed collision, rear-end impact, side-swipe contact, parking impact, road debris, and poor weather visibility. Windshield damage often starts from stone impact and worsens with temperature changes."
+    },
+    {
+      "id": "safety_1",
+      "topic": "Safety precautions",
+      "content": "If severe deformation or windshield damage is visible, avoid driving unless absolutely necessary. Park safely, enable hazard lights, check for injuries, and contact emergency services or roadside assistance when risk is high."
+    },
+    {
+      "id": "repair_1",
+      "topic": "Repair suggestions",
+      "content": "Minor scratch/deformation may be suitable for scheduled bodywork. Medium deformation should be inspected for frame alignment. Severe deformation or cracked windshield needs urgent professional inspection before continued road use."
+    },
+    {
+      "id": "risk_1",
+      "topic": "Risk assessment",
+      "content": "Severe structural damage can reduce crash protection and control stability. Windshield damage may reduce driver visibility and compromise airbag support. Increasing confidence and multiple severe classes should be treated as elevated risk."
+    },
+    {
+      "id": "actions_1",
+      "topic": "Recommended actions",
+      "content": "Document damage with photos, avoid high-speed driving, get towing for severe cases, and request diagnostic checks for brakes, alignment, suspension, and steering. Follow insurer and local authority procedures after accidents."
+    }
+  ]
+}
